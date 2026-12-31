@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10172a">
+    <title>Page 3 of 5 | Explore</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="page-card">
+        <div class="eyebrow">A little something to explore</div>
+        <div class="page-count">03 <span>/ 05</span></div>
+        <h1>Halfway there</h1>
+        <p class="description">You’re right in the middle. Jump to any page with the numbered buttons, or continue to the next one.</p>
+        <nav class="pagination" aria-label="Page navigation">
+            <a class="step-link" href="page2.html" aria-label="Previous page">← <span>Previous</span></a>
+            <div class="page-links">
+                <a href="base.html" aria-label="Page 1">1</a>
+                <a href="page2.html" aria-label="Page 2">2</a>
+                <a href="page3.html" class="active" aria-current="page" aria-label="Page 3, current page">3</a>
+                <a href="page4.html" aria-label="Page 4">4</a>
+                <a href="page5.html" aria-label="Page 5">5</a>
+            </div>
+            <a class="step-link" href="page4.html" aria-label="Next page"><span>Next</span> →</a>
+        </nav>
+        <div class="progress-track" aria-label="Progress: 3 of 5">
+            <span style="--progress: 60%"></span>
+        </div>
+    </main>
+</body>
+</html>

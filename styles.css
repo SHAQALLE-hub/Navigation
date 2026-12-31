@@ -1,0 +1,189 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap");
+
+:root {
+    color-scheme: dark;
+    font-family: "DM Sans", sans-serif;
+    color: #f4f6ff;
+    background: #10172a;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background:
+        radial-gradient(ellipse at 15% 15%, rgba(69, 92, 183, 0.24), transparent 38%),
+        radial-gradient(ellipse at 85% 85%, rgba(38, 193, 177, 0.13), transparent 35%),
+        #10172a;
+}
+
+.page-card {
+    width: min(100%, 680px);
+    padding: clamp(32px, 7vw, 64px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 28px;
+    background: rgba(24, 33, 55, 0.88);
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.32);
+    text-align: center;
+}
+
+.eyebrow {
+    color: #8f9bb8;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.page-count {
+    margin-top: 32px;
+    color: #72e1d1;
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(3.5rem, 12vw, 5.5rem);
+    font-weight: 800;
+    letter-spacing: -0.08em;
+    line-height: 1;
+}
+
+.page-count span {
+    color: #68738e;
+    font-size: 0.35em;
+    letter-spacing: 0;
+}
+
+h1 {
+    margin: 20px 0 12px;
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(1.65rem, 5vw, 2.5rem);
+    letter-spacing: -0.045em;
+}
+
+.description {
+    max-width: 440px;
+    margin: 0 auto;
+    color: #aab3c9;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+}
+
+.step-link,
+.page-links a {
+    min-height: 46px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 13px;
+    color: #c7cee0;
+    text-decoration: none;
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.step-link {
+    gap: 8px;
+    padding: 0 14px;
+    background: rgba(255, 255, 255, 0.04);
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.page-links {
+    display: flex;
+    gap: 8px;
+}
+
+.page-links a {
+    width: 46px;
+    font-weight: 700;
+}
+
+.step-link:hover,
+.page-links a:hover {
+    transform: translateY(-2px);
+    border-color: rgba(114, 225, 209, 0.55);
+    background: rgba(114, 225, 209, 0.1);
+    color: #72e1d1;
+}
+
+.page-links a.active {
+    border-color: #72e1d1;
+    background: #72e1d1;
+    color: #10172a;
+    box-shadow: 0 6px 20px rgba(114, 225, 209, 0.2);
+}
+
+.progress-track {
+    height: 4px;
+    overflow: hidden;
+    margin-top: 32px;
+    border-radius: 99px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.progress-track span {
+    width: var(--progress);
+    height: 100%;
+    display: block;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #72e1d1, #8b9eff);
+}
+
+a:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+@media (max-width: 540px) {
+    .page-card {
+        padding: 32px 20px;
+        border-radius: 22px;
+    }
+
+    .pagination {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .step-link {
+        flex: 1;
+    }
+
+    .page-links {
+        order: -1;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .page-links a {
+        width: 42px;
+        min-height: 42px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
